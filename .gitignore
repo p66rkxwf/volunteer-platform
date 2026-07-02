@@ -1,0 +1,46 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+*.log
+npm-debug.log*
+
+# env files
+.env.local
+
+.dev.vars
+
+# vercel
+.vercel
+
+# next.js type generation
+next-env.d.ts
+*.tsbuildinfo
+
+# editors
+.vscode/
+.idea/
+
+# uploaded announcement attachments
+public/storage/attachments/*
+!public/storage/attachments/.gitkeep
+
+# backups
+/backups/
+
+# OpenNext build output
+/.open-next/
+
+# wrangler local dev cache
+/.wrangler/
